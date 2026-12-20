@@ -1,10 +1,5 @@
-/* =========================================================
-   MOBILE.CSS - Adaptación Responsive (Punto de quiebre móvil)
-   ========================================================= */
+@media screen and (max-width: 900px) {
 
-@media screen and (max-width: 768px) {
-
-    /* --- Evitar desbordamiento horizontal (scroll izq/der) --- */
     *, *::before, *::after {
         box-sizing: border-box;
     }
@@ -28,12 +23,16 @@
         padding: 0 12px;
     }
 
-    /* --- Barra de navegación --- */
     .navbar {
+        height: auto;
+        min-height: 70px;
         flex-direction: column;
         align-items: center;
-        gap: 12px;
-        padding: 15px 10px;
+        justify-content: center;
+        gap: 10px;
+        padding: 15px 12px;
+        position: relative;
+        width: 100%;
     }
 
     .logofriends img {
@@ -45,20 +44,22 @@
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 8px 12px;
+        align-items: center;
+        gap: 8px 14px;
+        width: 100%;
         padding: 0;
         margin: 0;
-        width: 100%;
     }
 
     .nav-links a {
         display: inline-block;
+        white-space: nowrap;
         font-size: 0.9rem;
-        padding: 6px 10px;
+        padding: 4px 8px;
         text-align: center;
     }
 
-    /* --- Título principal (Header) --- */
+  
     header {
         padding: 20px 10px;
         text-align: center;
@@ -77,17 +78,19 @@
         font-size: 0.8em;
     }
 
-    /* --- Sección: Sobre la serie --- */
+
     #sobrelaserie {
         display: flex;
         flex-direction: column;
+        align-items: center;
         gap: 20px;
-        padding: 20px 10px;
+        padding: 25px 15px;
         width: 100%;
     }
 
     #sobrelaserie .contenido {
         width: 100%;
+        max-width: 100%;
     }
 
     #sobrelaserie h2 {
@@ -107,11 +110,41 @@
 
     #derecha img {
         width: 100%;
+        max-width: 480px;
         height: auto;
         border-radius: 8px;
     }
 
-    /* --- Sección: Personajes (1 columna en móvil) --- */
+    
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #redes-sociales {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    #redes-sociales img {
+        width: 32px;
+        height: 32px;
+    }
+
+}
+
+
+@media screen and (max-width: 768px) {
+
+  
     #personajes {
         padding: 20px 10px;
         width: 100%;
@@ -147,7 +180,6 @@
         margin-top: 10px;
     }
 
-    /* --- Sección: Temporadas --- */
     #temporadas {
         padding: 20px 10px;
         width: 100%;
@@ -174,7 +206,6 @@
         font-size: 0.95rem;
     }
 
-    /* --- Sección: Introducción y multimedia (100% ancho) --- */
     #introduccion {
         padding: 20px 10px;
         width: 100%;
@@ -205,7 +236,7 @@
     .youtube {
         position: relative;
         width: 100%;
-        padding-bottom: 56.25%; /* Proporción 16:9 */
+        padding-bottom: 56.25%;
         height: 0;
         overflow: hidden;
         border-radius: 8px;
@@ -230,7 +261,7 @@
         height: 100%;
     }
 
-    /* --- Sección: Formulario --- */
+
     #formulario {
         padding: 20px 10px;
         width: 100%;
@@ -267,32 +298,8 @@
         resize: vertical;
     }
 
-    /* --- Footer --- */
-    .footer {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-        gap: 12px;
-        padding: 20px 10px;
-        width: 100%;
-    }
-
-    #redes-sociales {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-    }
-
-    #redes-sociales img {
-        width: 32px;
-        height: 32px;
-    }
 }
 
-/* Ajuste extra para teléfonos muy chicos */
 @media screen and (max-width: 480px) {
     .titulo-friends {
         font-size: 1.7rem;

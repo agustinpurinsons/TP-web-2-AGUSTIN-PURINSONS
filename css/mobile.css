@@ -1,0 +1,305 @@
+/* =========================================================
+   MOBILE.CSS - Adaptación Responsive (Punto de quiebre móvil)
+   ========================================================= */
+
+@media screen and (max-width: 768px) {
+
+    /* --- Evitar desbordamiento horizontal (scroll izq/der) --- */
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    img, video, iframe {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    main {
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    /* --- Barra de navegación --- */
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .logofriends img {
+        max-width: 160px;
+        height: auto;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 12px;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: inline-block;
+        font-size: 0.9rem;
+        padding: 6px 10px;
+        text-align: center;
+    }
+
+    /* --- Título principal (Header) --- */
+    header {
+        padding: 20px 10px;
+        text-align: center;
+    }
+
+    .titulo-friends {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: nowrap;
+        font-size: clamp(1.8rem, 8vw, 3rem);
+        gap: 2px;
+    }
+
+    .titulo-friends .punto {
+        font-size: 0.8em;
+    }
+
+    /* --- Sección: Sobre la serie --- */
+    #sobrelaserie {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #sobrelaserie .contenido {
+        width: 100%;
+    }
+
+    #sobrelaserie h2 {
+        font-size: 1.6rem;
+        text-align: center;
+    }
+
+    #sobrelaserie h3 {
+        font-size: 1.2rem;
+    }
+
+    #derecha {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    #derecha img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    /* --- Sección: Personajes (1 columna en móvil) --- */
+    #personajes {
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #personajes h2 {
+        font-size: 1.6rem;
+        text-align: center;
+        margin-bottom: 16px;
+    }
+
+    .personajes {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .personaje {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .personaje img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .personaje h4 {
+        font-size: 1.2rem;
+        margin-top: 10px;
+    }
+
+    /* --- Sección: Temporadas --- */
+    #temporadas {
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #temporadas h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    details.Temporadas {
+        width: 100%;
+        margin-bottom: 12px;
+        padding: 10px;
+    }
+
+    details.Temporadas summary {
+        font-size: 1rem;
+        cursor: pointer;
+    }
+
+    details.Temporadas ul {
+        padding-left: 16px;
+        font-size: 0.95rem;
+    }
+
+    /* --- Sección: Introducción y multimedia (100% ancho) --- */
+    #introduccion {
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #introduccion-texto h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    .media-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 100%;
+    }
+
+    .media-card {
+        width: 100%;
+    }
+
+    .media-card h3 {
+        font-size: 1.1rem;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .youtube {
+        position: relative;
+        width: 100%;
+        padding-bottom: 56.25%; /* Proporción 16:9 */
+        height: 0;
+        overflow: hidden;
+        border-radius: 8px;
+    }
+
+    .youtube iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+
+    .spotify {
+        width: 100%;
+        height: 152px;
+    }
+
+    .spotify iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+    /* --- Sección: Formulario --- */
+    #formulario {
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #formulario h2 {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+
+    #formulario p {
+        text-align: center;
+        font-size: 0.95rem;
+    }
+
+    #formulario form {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #formulario input,
+    #formulario textarea,
+    #formulario button {
+        width: 100%;
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    #formulario textarea {
+        min-height: 120px;
+        resize: vertical;
+    }
+
+    /* --- Footer --- */
+    .footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 12px;
+        padding: 20px 10px;
+        width: 100%;
+    }
+
+    #redes-sociales {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    #redes-sociales img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+/* Ajuste extra para teléfonos muy chicos */
+@media screen and (max-width: 480px) {
+    .titulo-friends {
+        font-size: 1.7rem;
+    }
+
+    .nav-links a {
+        font-size: 0.85rem;
+        padding: 5px 8px;
+    }
+}
